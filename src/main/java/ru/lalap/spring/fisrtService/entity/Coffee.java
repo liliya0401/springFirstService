@@ -1,5 +1,7 @@
 package ru.lalap.spring.fisrtService.entity;
 
+import com.fasterxml.jackson.annotation.JsonCreator;
+
 import java.util.UUID;
 
 public class Coffee {
@@ -11,6 +13,7 @@ public class Coffee {
         this.name = name;
     }
 
+    @JsonCreator
     public Coffee(String name) {
         this(UUID.randomUUID().toString(), name);
     }
